@@ -1,25 +1,25 @@
 class SingBoxRef1nd < Formula
   desc "Universal proxy platform (reF1nd fork)"
   homepage "https://github.com/reF1nd/sing-box/tree/reF1nd-testing"
-  version "1.14.6"
+  version "1.14.7"
   license "GPL-3.0-or-later"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.14.6-reF1nd/sing-box-1.14.6-reF1nd-darwin-arm64.tar.gz"
-      sha256 "4e178e7b97b9120635c44ffc5729ee74e4bf8649bd797f4bd43c7043a5b585ff"
+      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.14.7-reF1nd/sing-box-1.14.7-reF1nd-darwin-arm64.tar.gz"
+      sha256 "254fba4bb0a1265268ae3be8f0b0d914532be0f8a34932c1e715d98b17fb9c4b"
     else
-      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.14.6-reF1nd/sing-box-1.14.6-reF1nd-darwin-amd64.tar.gz"
-      sha256 "b3c1d34ad9dd8b5c55acad16c64025d16d6822acfdc65e3ae29a49795f8b6f16"
+      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.14.7-reF1nd/sing-box-1.14.7-reF1nd-darwin-amd64.tar.gz"
+      sha256 "b34a12233338b0eba2220dfb03704f62fe2e27105e93d9a3fe810b0beca9d084"
     end
   end
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.14.6-reF1nd/sing-box-1.14.6-reF1nd-linux-arm64-musl.tar.gz"
-      sha256 "adb2bba70b9aed6050d4bb3c4f3852c65e551c81f225af1a58f88b180b366fda"
+      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.14.7-reF1nd/sing-box-1.14.7-reF1nd-linux-arm64-musl.tar.gz"
+      sha256 "2d3f4ad756e9f54e8b0868bd4360494875bb3599728f59230571fdf88236e3a5"
     else
-      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.14.6-reF1nd/sing-box-1.14.6-reF1nd-linux-amd64-musl.tar.gz"
-      sha256 "ce4c39d48ae7780dab57891847e2a07f6a19d369fc35867f48d172c7755f08d8"
+      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.14.7-reF1nd/sing-box-1.14.7-reF1nd-linux-amd64-musl.tar.gz"
+      sha256 "4f01fd3db92ec8df644bf87ba0582c55342b881709567c3f0c8ee246763b4ecf"
     end
   end
 
