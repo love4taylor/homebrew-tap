@@ -5,20 +5,20 @@ class SingBoxRef1ndTesting < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.16-reF1nd/sing-box-1.15.0-alpha.16-reF1nd-darwin-arm64.tar.gz"
-      sha256 "718e5a6447b2a1765ee7dc39275a4bf2bd03e90f307489350a9aedd45faa8e74"
+      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.16-reF1nd.1/sing-box-1.15.0-alpha.16-reF1nd.1-darwin-arm64.tar.gz"
+      sha256 "855ae90ea38e9b08631c916e84fc00a42164778fd26d1d9a1edf7a6c95714f42"
     else
-      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.16-reF1nd/sing-box-1.15.0-alpha.16-reF1nd-darwin-amd64.tar.gz"
-      sha256 "c4d885e028c50bc65eb3b11602170b92421856dcfd72fa838592b392add66a8a"
+      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.16-reF1nd.1/sing-box-1.15.0-alpha.16-reF1nd.1-darwin-amd64.tar.gz"
+      sha256 "d5aec0c2bd0938c9456587b30aafda9be3f4c7af33b55aa22f938d1038641757"
     end
   end
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.16-reF1nd/sing-box-1.15.0-alpha.16-reF1nd-linux-arm64-musl.tar.gz"
-      sha256 "9ba0949be8da7f92d0b7c16b621f8553f96b0b34b4006335e942d9f8c41efffe"
+      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.16-reF1nd.1/sing-box-1.15.0-alpha.16-reF1nd.1-linux-arm64-musl.tar.gz"
+      sha256 "0604af9b4db3572ce43e8cfbf5c9b9f2257ca13328c58c69af4f1e6cb92f2dc5"
     else
-      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.16-reF1nd/sing-box-1.15.0-alpha.16-reF1nd-linux-amd64-musl.tar.gz"
-      sha256 "8de9a75ca9f45bf0bf66e616c7528e0e453c9c5a7747ad047166c42dc9882374"
+      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.16-reF1nd.1/sing-box-1.15.0-alpha.16-reF1nd.1-linux-amd64-musl.tar.gz"
+      sha256 "3ece9b19df17076a58c820067b2f60c7995e82a94be46720222aa63d09e4758c"
     end
   end
 
