@@ -5,20 +5,20 @@ class SingBoxRef1ndTesting < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.16-reF1nd.1/sing-box-1.15.0-alpha.16-reF1nd.1-darwin-arm64.tar.gz"
-      sha256 "855ae90ea38e9b08631c916e84fc00a42164778fd26d1d9a1edf7a6c95714f42"
+      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.17-reF1nd/sing-box-1.15.0-alpha.17-reF1nd-darwin-arm64.tar.gz"
+      sha256 "8da53c0bb31a028bda4804f0fccb9c4c0e8dd0ef7148e43b8dc77fc42f51f5cc"
     else
-      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.16-reF1nd.1/sing-box-1.15.0-alpha.16-reF1nd.1-darwin-amd64.tar.gz"
-      sha256 "d5aec0c2bd0938c9456587b30aafda9be3f4c7af33b55aa22f938d1038641757"
+      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.17-reF1nd/sing-box-1.15.0-alpha.17-reF1nd-darwin-amd64.tar.gz"
+      sha256 "dc8c28d1808532560d1e29adf33676ed798c927c30753f6282f797cf33020cb0"
     end
   end
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.16-reF1nd.1/sing-box-1.15.0-alpha.16-reF1nd.1-linux-arm64-musl.tar.gz"
-      sha256 "0604af9b4db3572ce43e8cfbf5c9b9f2257ca13328c58c69af4f1e6cb92f2dc5"
+      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.17-reF1nd/sing-box-1.15.0-alpha.17-reF1nd-linux-arm64-musl.tar.gz"
+      sha256 "2b387214af5e575a2bd18e6887c2768a9547ae7151ed766f56d718e0aa65f5c6"
     else
-      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.16-reF1nd.1/sing-box-1.15.0-alpha.16-reF1nd.1-linux-amd64-musl.tar.gz"
-      sha256 "3ece9b19df17076a58c820067b2f60c7995e82a94be46720222aa63d09e4758c"
+      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.17-reF1nd/sing-box-1.15.0-alpha.17-reF1nd-linux-amd64-musl.tar.gz"
+      sha256 "7dc326ddb4a824b17364b7e9dbe747e6743737195946459da0274cc37c156011"
     end
   end
 
