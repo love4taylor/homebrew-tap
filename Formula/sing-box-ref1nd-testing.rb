@@ -5,20 +5,20 @@ class SingBoxRef1ndTesting < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.17-reF1nd/sing-box-1.15.0-alpha.17-reF1nd-darwin-arm64.tar.gz"
-      sha256 "8da53c0bb31a028bda4804f0fccb9c4c0e8dd0ef7148e43b8dc77fc42f51f5cc"
+      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.18-reF1nd/sing-box-1.15.0-alpha.18-reF1nd-darwin-arm64.tar.gz"
+      sha256 "94ee04b9b937259f590e5b6448390818a3a254a26efcf71d96a3cdfe8e0650bf"
     else
-      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.17-reF1nd/sing-box-1.15.0-alpha.17-reF1nd-darwin-amd64.tar.gz"
-      sha256 "dc8c28d1808532560d1e29adf33676ed798c927c30753f6282f797cf33020cb0"
+      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.18-reF1nd/sing-box-1.15.0-alpha.18-reF1nd-darwin-amd64.tar.gz"
+      sha256 "4098c5a2679623949256a47e5758de3d1a091fae650da92d1ce93e323c4f3e34"
     end
   end
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.17-reF1nd/sing-box-1.15.0-alpha.17-reF1nd-linux-arm64-musl.tar.gz"
-      sha256 "2b387214af5e575a2bd18e6887c2768a9547ae7151ed766f56d718e0aa65f5c6"
+      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.18-reF1nd/sing-box-1.15.0-alpha.18-reF1nd-linux-arm64-musl.tar.gz"
+      sha256 "9e98d5713d218b5e560898dd4ae4e29e8ce1d1917c6f17abbd4cc8f800cf1284"
     else
-      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.17-reF1nd/sing-box-1.15.0-alpha.17-reF1nd-linux-amd64-musl.tar.gz"
-      sha256 "7dc326ddb4a824b17364b7e9dbe747e6743737195946459da0274cc37c156011"
+      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.18-reF1nd/sing-box-1.15.0-alpha.18-reF1nd-linux-amd64-musl.tar.gz"
+      sha256 "06d0444b590d52d77fe9121a5b53519263159e454800497d16d1f806fd827987"
     end
   end
 
