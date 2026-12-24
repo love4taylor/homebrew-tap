@@ -5,20 +5,20 @@ class SingBoxRef1ndTesting < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-beta.2-reF1nd/sing-box-1.15.0-beta.2-reF1nd-darwin-arm64.tar.gz"
-      sha256 "25782defe1f78792305ba911d7056c1738d96727f073ccbcce00f945a7ab94e9"
+      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-beta.6-reF1nd/sing-box-1.15.0-beta.6-reF1nd-darwin-arm64.tar.gz"
+      sha256 "5db00d8db4b07e36915781183ff2300c118b4c27360941cc11b29f4109391af6"
     else
-      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-beta.2-reF1nd/sing-box-1.15.0-beta.2-reF1nd-darwin-amd64.tar.gz"
-      sha256 "92bc7c412790daa7ab3ccba2d850edef1dfa178f20640658938757889295618d"
+      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-beta.6-reF1nd/sing-box-1.15.0-beta.6-reF1nd-darwin-amd64.tar.gz"
+      sha256 "81e78366100084fc0b8d0e2da64b19c57c0088653537d93bab2604c9608f90f6"
     end
   end
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-beta.2-reF1nd/sing-box-1.15.0-beta.2-reF1nd-linux-arm64-musl.tar.gz"
-      sha256 "9ea0af74a48ca57d9180d124fe3ac41d843bca4b5626813dc083a8d76638e733"
+      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-beta.6-reF1nd/sing-box-1.15.0-beta.6-reF1nd-linux-arm64-musl.tar.gz"
+      sha256 "dba197857f3595f60e6008d9cdb6e95a16072ac22d8978879a21180775fd4833"
     else
-      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-beta.2-reF1nd/sing-box-1.15.0-beta.2-reF1nd-linux-amd64-musl.tar.gz"
-      sha256 "72ae0d896885d603ed2b4e13b3fd7e09e2b27ee2e350128673419f473f15273f"
+      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-beta.6-reF1nd/sing-box-1.15.0-beta.6-reF1nd-linux-amd64-musl.tar.gz"
+      sha256 "2bdafbef5b268791cfb41fa20c24eeed1016977b632dd841cb71b4d44f74d318"
     end
   end
 
