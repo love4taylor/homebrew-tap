@@ -5,20 +5,20 @@ class SingBoxRef1ndTesting < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-beta.6-reF1nd/sing-box-1.15.0-beta.6-reF1nd-darwin-arm64.tar.gz"
-      sha256 "5db00d8db4b07e36915781183ff2300c118b4c27360941cc11b29f4109391af6"
+      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-beta.6-reF1nd.1/sing-box-1.15.0-beta.6-reF1nd.1-darwin-arm64.tar.gz"
+      sha256 "2dabafa2bc30b5e59a62c3ba5776c890841e691c54e59bda86d9d720a2f5c799"
     else
-      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-beta.6-reF1nd/sing-box-1.15.0-beta.6-reF1nd-darwin-amd64.tar.gz"
-      sha256 "81e78366100084fc0b8d0e2da64b19c57c0088653537d93bab2604c9608f90f6"
+      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-beta.6-reF1nd.1/sing-box-1.15.0-beta.6-reF1nd.1-darwin-amd64.tar.gz"
+      sha256 "2f4c439e2145c4198de06fd4b232df6fe842e1c9b0864d61df27308efbed37b3"
     end
   end
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-beta.6-reF1nd/sing-box-1.15.0-beta.6-reF1nd-linux-arm64-musl.tar.gz"
-      sha256 "dba197857f3595f60e6008d9cdb6e95a16072ac22d8978879a21180775fd4833"
+      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-beta.6-reF1nd.1/sing-box-1.15.0-beta.6-reF1nd.1-linux-arm64-musl.tar.gz"
+      sha256 "4ccb9fa18af76e50cfd1e6f576fd04e37c1c4ff3d7f8149c9e40963ab1932990"
     else
-      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-beta.6-reF1nd/sing-box-1.15.0-beta.6-reF1nd-linux-amd64-musl.tar.gz"
-      sha256 "2bdafbef5b268791cfb41fa20c24eeed1016977b632dd841cb71b4d44f74d318"
+      url "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-beta.6-reF1nd.1/sing-box-1.15.0-beta.6-reF1nd.1-linux-amd64-musl.tar.gz"
+      sha256 "419fd8039031ca21a3918f3d961051e46a2f157c0eacc33ce7637022493619bd"
     end
   end
 
